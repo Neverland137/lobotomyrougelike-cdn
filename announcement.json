@@ -23,7 +23,7 @@
               "subtitle": "须知"
             },
             {
-              "text": "本模组由中国人制作，因此，游玩前请确保您支持“一个中国”政策。\n本模组不支持盗版《脑叶公司》游戏，包括但不限于“学习版”、“手机游戏平台”、“云电脑”、“云游戏”等。若使用盗版游玩本模组则可能产生严重BUG，且作者不为此负责。只有从电脑端Steam平台下载的游戏是正版游戏。\n本模组需要在BaseMod1.3.1及以上的版本运行，您可以在游戏主页的左上角查看BaseMod版本号。以5开头的任何版本号都不正确。\n如果您的BaseMod版本号不正确，请前往这个链接下载：",
+              "text": "本模组由中国人制作，因此，游玩前请确保您支持“一个中国”政策。\n本模组不支持盗版《脑叶公司》游戏，包括但不限于“学习版”、“手机游戏平台”、“云电脑”、“云游戏”等。若使用盗版游玩本模组则可能产生严重BUG，且作者不为此负责。只有从电脑端Steam平台下载的游戏是正版游戏。\n禁止任何使用本模组盈利的行为，例如售卖本模组、售卖含本模组在内的整合包、直播时要求观众打赏才会发模组。\n本模组需要在BaseMod1.3.1及以上的版本运行，您可以在游戏主页的左上角查看BaseMod版本号。以5开头的任何版本号都不正确。\n如果您的BaseMod版本号不正确，请前往这个链接下载：",
               "link": "https://www.nexusmods.com/site/mods/765",
               "linkText": "打开Nexus"
             },
@@ -314,7 +314,7 @@
               "text": "如果您希望：修改本模组、使用本模组制作整合包、与作者合作开发模组、向作者定制模因或者其它的《脑叶公司》模组，欢迎联系QQ2263221094。"
             },
             {
-              "text": "允许无授权分发，如果希望把这个模组发到群里或者什么地方，不用问我~"
+              "text": "允许无授权分发，如果希望把这个模组发到群里或者什么地方，不用问我，但必须写明模组作者。"
             }
           ]
         },
@@ -400,19 +400,19 @@
               "subtitle": "与《脑叶肉鸽》严重冲突的模组"
             },
             {
-              "text": "金笠异想体 | Bamboo_Hated Kim\n启用该模组会导致Rouge的模因详情不能正常显示\n浦牢异想体 | PuLao\n启用该模组会导致Rouge无法游玩"
+              "text": "金笠异想体 | Bamboo_Hated Kim\n自选回档 | HyperMemoryInflation\n流浪狐狸（存疑）\n缄默处子（存疑）\n魔法少女小圆系列（存疑）\n染色玫瑰（存疑）"
             },
             {
               "subtitle": "与《脑叶肉鸽》轻微冲突，不影响主要游玩体验的模组"
             },
             {
-              "text": "丘比异想体 | Incubator\n在Rouge模式下该模组不能触发“魔女之夜”，但常规游玩模式无影响\n碧蓝档案 | BlueArchive\n启用BA时，《脑叶肉鸽》的公告按钮消失\n殷红迷雾的回归 | Return of the Redmist\n在Rouge模式下挑战Kali会导致BUG，但常规游玩模式无影响"
+              "text": "丘比异想体 | Incubator\n在Rouge模式下该模组不能触发“魔女之夜”，但常规游玩模式无影响\n碧蓝档案 | BlueArchive\n启用BA时，《脑叶肉鸽》的公告按钮消失\n殷红迷雾的回归 | Return of the Redmist\n在Rouge模式下挑战Kali会导致BUG，但常规游玩模式无影响\n 浦牢异想体 | PuLao\n浦牢不能出现在开局的随机异想体中\n秀色魔女 | Candeloro\n秀色魔女的装备不能出现在开局的随机装备中"
             },
             {
               "subtitle": "曾经冲突，但现已修复的模组"
             },
             {
-              "text": "暂无"
+              "text": "薄瞑重置 | Twilight Reset\n黑森林计划 | Black Forest Plan"
             },
             {
               "subtitle": "看起来很容易冲突，但实际上不冲突的模组"
@@ -427,16 +427,28 @@
           "title": "Conflicting Mods",
           "content": [
             {
-              "subtitle": "Currently conflicting with Lobotomy Rougelike"
+              "subtitle": "Mods that seriously conflict with Lobotomy Rougelike"
             },
             {
-              "text": "Bamboo-Hated Kim Abnormality\nPuLao Abnormality"
+              "text": "Bamboo-Hated Kim Abnormality | Bamboo_Hated Kim\nSelective Save Rollback | HyperMemoryInflation\nWandering Fox (uncertain)\nSilent Maiden (uncertain)\nPuella Magi Madoka Magica series (uncertain)\nDyed Rose (uncertain)"
             },
             {
-              "subtitle": "Previously conflicting, now compatible"
+              "subtitle": "Mods with minor conflicts that do not affect the main experience"
             },
             {
-              "text": "None"
+              "text": "Incubator Abnormality | Incubator — in Rouge mode this mod cannot trigger “Walpurgisnacht”, but normal play is unaffected\nBlueArchive — when BA is enabled, the Lobotomy Rougelike announcement button disappears\nReturn of the Redmist — challenging Kali in Rouge mode causes bugs, but normal play is unaffected\nPuLao Abnormality | PuLao — PuLao cannot appear in the starting random Abnormalities\nCandeloro — Candeloro's equipment cannot appear in the starting random equipment"
+            },
+            {
+              "subtitle": "Previously conflicting, now fixed"
+            },
+            {
+              "text": "Twilight Reset | Twilight Reset\nBlack Forest Plan | Black Forest Plan"
+            },
+            {
+              "subtitle": "Mods that look likely to conflict but actually do not"
+            },
+            {
+              "text": "Original Sephirah Villa | Original Sephirah Villa"
             }
           ]
         },
@@ -445,16 +457,28 @@
           "title": "競合するMOD一覧",
           "content": [
             {
-              "subtitle": "現在『脳葉ローグライク』と競合するMOD"
+              "subtitle": "『脳葉ローグライク』と深刻に競合するMOD"
             },
             {
-              "text": "金笠アブノーマリティ\n浦牢アブノーマリティ"
+              "text": "金笠アブノーマリティ | Bamboo_Hated Kim\n任意巻き戻し | HyperMemoryInflation\n流浪の狐（疑わしい）\n沈黙の処女（疑わしい）\n魔法少女まどか☆マギカシリーズ（疑わしい）\n染められた薔薇（疑わしい）"
             },
             {
-              "subtitle": "以前は競合していたが、現在は競合しないMOD"
+              "subtitle": "『脳葉ローグライク』と軽度に競合するが、主なプレイ体験には影響しないMOD"
             },
             {
-              "text": "なし"
+              "text": "キューピーアブノーマリティ | Incubator：Rougeモードでは「魔女の夜」を発動できませんが、通常プレイには影響しません\nブルーアーカイブ | BlueArchive：BAを有効にすると、『脳葉ローグライク』の告知ボタンが消えます\n殷紅の霧の帰還 | Return of the Redmist：RougeモードでKaliに挑戦するとBUGが発生しますが、通常プレイには影響しません\n浦牢アブノーマリティ | PuLao：浦牢は開始時のランダムアブノーマリティに出現できません\n秀色の魔女 | Candeloro：秀色の魔女の装備は開始時のランダム装備に出現できません"
+            },
+            {
+              "subtitle": "以前は競合していましたが、現在は修正済みのMOD"
+            },
+            {
+              "text": "薄瞑リセット | Twilight Reset\n黒い森計画 | Black Forest Plan"
+            },
+            {
+              "subtitle": "競合しやすそうに見えますが、実際には競合しないMOD"
+            },
+            {
+              "text": "宣伝部 | Original Sephirah Villa"
             }
           ]
         },
@@ -463,16 +487,28 @@
           "title": "충돌 모드 목록",
           "content": [
             {
-              "subtitle": "현재 《뇌엽 로그라이크》와 충돌하는 모드"
+              "subtitle": "《뇌엽 로그라이크》와 심각하게 충돌하는 모드"
             },
             {
-              "text": "금립 환상체\n포로 환상체"
+              "text": "금립 환상체 | Bamboo_Hated Kim\n선택적 롤백 | HyperMemoryInflation\n떠돌이 여우 (불확실)\n침묵의 처녀 (불확실)\n마법소녀 마도카 마기카 시리즈 (불확실)\n염색된 장미 (불확실)"
             },
             {
-              "subtitle": "과거에 충돌했지만 현재는 충돌하지 않는 모드"
+              "subtitle": "《뇌엽 로그라이크》와 경미하게 충돌하지만 주요 플레이 경험에는 영향을 주지 않는 모드"
             },
             {
-              "text": "없음"
+              "text": "큐베 환상체 | Incubator: Rouge 모드에서는 이 모드가 “마녀의 밤”을 발동할 수 없지만 일반 플레이에는 영향이 없습니다\n블루 아카이브 | BlueArchive: BA를 활성화하면 《뇌엽 로그라이크》의 공지 버튼이 사라집니다\n홍안개의 귀환 | Return of the Redmist: Rouge 모드에서 Kali에 도전하면 버그가 발생하지만 일반 플레이에는 영향이 없습니다\n포로 환상체 | PuLao: 포로는 시작 무작위 이상체에 나타날 수 없습니다\n수색 마녀 | Candeloro: 수색 마녀의 장비는 시작 무작위 장비에 나타날 수 없습니다"
+            },
+            {
+              "subtitle": "과거에 충돌했지만 현재는 수정된 모드"
+            },
+            {
+              "text": "박명 리셋 | Twilight Reset\n검은 숲 계획 | Black Forest Plan"
+            },
+            {
+              "subtitle": "충돌할 것처럼 보이지만 실제로는 충돌하지 않는 모드"
+            },
+            {
+              "text": "선전부 | Original Sephirah Villa"
             }
           ]
         },
@@ -481,16 +517,727 @@
           "title": "Список конфликтующих модов",
           "content": [
             {
-              "subtitle": "В настоящее время конфликтуют с Lobotomy Rougelike"
+              "subtitle": "Моды, серьёзно конфликтующие с Lobotomy Rougelike"
             },
             {
-              "text": "Абнормальность Bamboo-Hated Kim\nАбнормальность Poro"
+              "text": "Абнормальность Bamboo-Hated Kim | Bamboo_Hated Kim\nВыборочный откат | HyperMemoryInflation\nБродячая лиса (под вопросом)\nМолчаливая дева (под вопросом)\nСерия «Puella Magi Madoka Magica» (под вопросом)\nОкрашенная роза (под вопросом)"
             },
             {
-              "subtitle": "Ранее конфликтовали, теперь совместимы"
+              "subtitle": "Моды с незначительными конфликтами, не влияющими на основной опыт"
             },
             {
-              "text": "Нет"
+              "text": "Абнормальность Incubator | Incubator — в режиме Rouge этот мод не может активировать «Вальпургиеву ночь», но обычная игра не затронута\nBlueArchive — при включённом BA кнопка объявлений Lobotomy Rougelike исчезает\nReturn of the Redmist — вызов Kali в режиме Rouge вызывает баг, но обычная игра не затронута\nАбнормальность PuLao | PuLao — PuLao не может появляться среди стартовых случайных аномалий\nCandeloro — снаряжение Candeloro не может появляться в стартовом случайном снаряжении"
+            },
+            {
+              "subtitle": "Ранее конфликтовали, теперь исправлены"
+            },
+            {
+              "text": "Сброс Twilight | Twilight Reset\nПлан Чёрного леса | Black Forest Plan"
+            },
+            {
+              "subtitle": "Моды, которые выглядят конфликтными, но на самом деле не конфликтуют"
+            },
+            {
+              "text": "Отдел пропаганды | Original Sephirah Villa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "notice-007",
+      "type": "permanent",
+      "locales": [
+        {
+          "code": "cn",
+          "title": "26.12.5更新",
+          "content": [
+            {
+              "subtitle": "新增功能"
+            },
+            {
+              "text": "增加“兼容性检查”功能，该按钮位于游戏主页，点击后即可查看目前启用的模组中，有多少模组与脑叶肉鸽可能存在冲突。"
+            },
+            {
+              "text": "该功能存在误报可能，尤其是对于“安装模组后自动发放装备”的EGO模组。"
+            },
+            {
+              "text": "欢迎大家按照模组冲突，报告“兼容性检查”中提到的模组，如果能随问卷附带模组本体就再好不过了。"
+            },
+            {
+              "text": "我会持续尝试解决冲突问题！"
+            },
+            {
+              "subtitle": "体验优化"
+            },
+            {
+              "text": "职员受到附加伤害时，附加伤害的伤害类型固定为白色，避免了附加伤害将疯员工打死的问题。"
+            },
+            {
+              "text": "“造成伤害越高，伤害数字越大”的效果增加上限，至多为原版伤害数字大小的20倍。"
+            },
+            {
+              "text": "第一天中，随机出逃事件只随机W级异想体。若没有符合要求的异想体，则当天不刷新随机出逃事件，避免了第一天蓝星出逃无法战胜的问题。"
+            },
+            {
+              "text": "熔炉中，结局专属模因（如Hokma专属模因“沉默的代价”）不再出现在模因列表中。"
+            },
+            {
+              "text": "熔炉中，鼠标放在模因上时显示的描述中，增加对于模因等级和流派的描述。"
+            },
+            {
+              "text": "“异想天开”中，禁止出现异想体“白夜”的交换项。"
+            },
+            {
+              "text": "优化了“能力建设”导致卡顿的问题。"
+            },
+            {
+              "text": "Hokma战斗中，当员工全部死亡，只有叛徒存活时，本局游戏视为失败，避免了该情况下游戏无法结束的问题。"
+            },
+            {
+              "text": "内置公告左侧的标题栏可以滚动了。"
+            },
+            {
+              "text": "优化了报错页面和体验，现在游戏发生报错而被迫中止时，弹窗会直接提供问卷链接和打包日志的功能。"
+            },
+            {
+              "subtitle": "平衡性调整"
+            },
+            {
+              "text": "1级任务奖励的LOB点改为30点，2级任务50点。"
+            },
+            {
+              "text": "“惜时”任务的限制次数由90次改为99次。"
+            },
+            {
+              "text": "强抗流派的3个1级模因由可叠加改为不可叠加。"
+            },
+            {
+              "text": "“此面向敌”效果除对异想体生效以外，也对考验和部长BOSS生效。"
+            },
+            {
+              "text": "“能力建设”只在场上存在异想体/考验/部长BOSS时，才会持续生成文职。"
+            },
+            {
+              "text": "熔炉中，燃烧诅咒时，必须投入一个诅咒模因和一件装备。"
+            },
+            {
+              "text": "Hokma专属模因“沉默的代价”新增效果：职员受到来源于白夜和使徒的恐惧伤害，统一为“轻松”级。获得该模因时，如果收容“一罪与百善”异想体，则将其移除。（你不会还想逃课吧？）"
+            },
+            {
+              "subtitle": "BUG修复"
+            },
+            {
+              "text": "修复了开始新一局时，上一局的状态概率保留至这一局的BUG。出现上一局才有的紫午夜、开局响警报、地图内出现上一局留下的血迹等等，都属于该BUG的范畴。"
+            },
+            {
+              "text": "修复了开局随机装备中，概率出现滚木装备（名称或贴图丢失的测试用装备）的问题。"
+            },
+            {
+              "text": "修复了开局随机装备中，概率出现不合法薄瞑装备，员工穿戴不合法装备进入下一天导致崩溃的问题，该问题曾出现在原版薄瞑和重置薄瞑上。"
+            },
+            {
+              "text": "修复了开局页面中快速点击切换部长的按钮，会产生多重影分身的BUG。"
+            },
+            {
+              "text": "修复了hod部长效果“自杀死亡时不再造成精神伤害”未生效的BUG。"
+            },
+            {
+              "text": "修复了yesod部长效果与文本不一致的BUG。"
+            },
+            {
+              "text": "修复了指派员工移动到特定电梯时，游戏报错的BUG。"
+            },
+            {
+              "text": "尝试修复了大退/小退后装备概率丢失的BUG。该修复有可能未成功。"
+            },
+            {
+              "text": "修复了快速点击同一份任务奖励产生报错的BUG。"
+            },
+            {
+              "text": "修复了“相变增韧”移除后，锁定血上限的效果未消失的BUG。"
+            },
+            {
+              "text": "修复了“协同治理”的减伤效果错误地对员工生效的BUG。"
+            },
+            {
+              "text": "修复了熔炉中“燃烧”诅咒模因时，诅咒又概率自我增生，导致游戏崩溃的BUG。"
+            },
+            {
+              "text": "修复了Binah线第36天开始时，游戏卡住或报错的BUG。"
+            },
+            {
+              "subtitle": "兼容性优化"
+            },
+            {
+              "text": "点击“探索支部”时，概率报错导致无法开始游戏，实际上是部分异想体模组与肉鸽冲突，现已优化。"
+            },
+            {
+              "text": "当安装了此类异想体模组时，新开一局肉鸽后，游戏会提醒你哪些模组有冲突，而不会像之前一样直接炸掉）"
+            },
+            {
+              "text": "完成任务领取装备奖励时，游戏概率报错，实际上是部分EGO模组与肉鸽冲突，现已优化。"
+            },
+            {
+              "text": "当安装了有问题的异想体模组时，新开一局肉鸽后，游戏会提醒你哪些模组有问题，而不会像之前一样直接炸掉。"
+            },
+            {
+              "text": "现在保留上述类型的模组不会影响肉鸽正常运行，它们的冲突等级已降为“轻微冲突”。"
+            },
+            {
+              "text": "特别感谢交流群群友“回忆”与“乐”协助测试！"
+            }
+          ]
+        },
+        {
+          "code": "en",
+          "title": "December 5, 2026 Update",
+          "content": [
+            {
+              "subtitle": "New Features"
+            },
+            {
+              "text": "Added a “Compatibility Check” feature. The button is on the title screen; click it to see how many enabled mods may conflict with Lobotomy Rougelike."
+            },
+            {
+              "text": "The check may produce false positives, especially for EGO mods that automatically grant equipment after installation."
+            },
+            {
+              "text": "If you encounter a mod conflict, please report the mods shown in the Compatibility Check. It would be even better if you can attach the mod files to the survey."
+            },
+            {
+              "text": "I will keep trying to resolve these conflicts!"
+            },
+            {
+              "subtitle": "Experience Improvements"
+            },
+            {
+              "text": "When employees take Additional Damage, its damage type is now fixed to White, preventing Additional Damage from killing panicked employees."
+            },
+            {
+              "text": "The “higher damage = larger damage number” effect now has a cap of 20× the vanilla damage number size."
+            },
+            {
+              "text": "On day 1, random escape events now only select WAW Abnormalities. If no eligible Abnormality exists, no escape event is generated that day, preventing unwinnable day-1 Blue Star escapes."
+            },
+            {
+              "text": "In the Furnace, ending-exclusive Memes (such as Hokma's “Price of Silence”) no longer appear in the Meme list."
+            },
+            {
+              "text": "In the Furnace, Meme tooltips now also show the Meme's grade and school."
+            },
+            {
+              "text": "In “Axiom”, the exchange option for WhiteNight is now forbidden."
+            },
+            {
+              "text": "Optimized the lag caused by “Capacity Building”."
+            },
+            {
+              "text": "In the Hokma fight, if all employees are dead and only the Betrayer remains, the run is now treated as a failure, preventing the game from becoming unable to end."
+            },
+            {
+              "text": "The title bar on the left side of the built-in announcements can now be scrolled."
+            },
+            {
+              "text": "Improved the error page and experience. When the game is forced to stop due to an error, the popup now directly provides the survey link and log packaging functions."
+            },
+            {
+              "subtitle": "Balance Changes"
+            },
+            {
+              "text": "Grade 1 task rewards now give 30 LOB points; Grade 2 gives 50."
+            },
+            {
+              "text": "The “Cherish Time” task limit has been changed from 90 to 99."
+            },
+            {
+              "text": "The three Grade 1 Memes of the Resistance school are now non-stackable instead of stackable."
+            },
+            {
+              "text": "“This Side Toward Enemy” now also affects Ordeals and Sephirah Bosses, in addition to Abnormalities."
+            },
+            {
+              "text": "“Capacity Building” now only continuously generates Clerks while an Abnormality, Ordeal, or Sephirah Boss is present."
+            },
+            {
+              "text": "In the Furnace, burning a curse now requires one curse Meme and one piece of equipment."
+            },
+            {
+              "text": "Hokma's exclusive Meme “Price of Silence” gains a new effect: fear damage employees receive from WhiteNight and its apostles is always treated as “Easy”. When this Meme is obtained, if One Sin and Hundreds of Good Deeds is contained, it is removed. (You didn't still want to skip class, did you?)"
+            },
+            {
+              "subtitle": "Bug Fixes"
+            },
+            {
+              "text": "Fixed a bug where, when starting a new run, state probabilities from the previous run carried over. Purple Midnight from the previous run, alarms at the start, blood stains left on the map, and similar issues all belonged to this bug."
+            },
+            {
+              "text": "Fixed a bug where starting random equipment could include “rolling log” equipment (test equipment with missing names or sprites)."
+            },
+            {
+              "text": "Fixed a bug where starting random equipment could include illegal Twilight equipment; wearing illegal equipment into the next day caused a crash. This occurred with both vanilla Twilight and Twilight Remake."
+            },
+            {
+              "text": "Fixed a bug where rapidly clicking the minister-switch buttons on the starting page created multiple afterimages."
+            },
+            {
+              "text": "Fixed a bug where Hod's minister effect “no longer deals mental damage on suicide death” did not work."
+            },
+            {
+              "text": "Fixed a bug where Yesod's minister effect did not match its text."
+            },
+            {
+              "text": "Fixed a bug where assigning employees to move to certain elevators caused an error."
+            },
+            {
+              "text": "Attempted to fix a bug where equipment could be lost after quitting to title or restarting. This fix may not be successful."
+            },
+            {
+              "text": "Fixed a bug where rapidly clicking the same task reward caused an error."
+            },
+            {
+              "text": "Fixed a bug where the locked HP cap effect did not disappear after “Phase-Change Toughening” was removed."
+            },
+            {
+              "text": "Fixed a bug where “Collaborative Governance”'s damage reduction incorrectly applied to employees."
+            },
+            {
+              "text": "Fixed a bug where burning a curse Meme in the Furnace could cause the curse to self-proliferate and crash the game."
+            },
+            {
+              "text": "Fixed a bug where the Binah route could freeze or error at the start of Day 36."
+            },
+            {
+              "subtitle": "Compatibility Improvements"
+            },
+            {
+              "text": "Clicking “Explore Branch” could sometimes error and prevent starting the game; this was actually caused by some Abnormality mods conflicting with Rouge. This has been improved."
+            },
+            {
+              "text": "When such Abnormality mods are installed, starting a new Rouge run now warns you which mods conflict, instead of crashing directly as before."
+            },
+            {
+              "text": "Claiming equipment rewards after completing tasks could sometimes error; this was actually caused by some EGO mods conflicting with Rouge. This has been improved."
+            },
+            {
+              "text": "When problematic mods are installed, starting a new Rouge run now warns you which mods have problems, instead of crashing directly as before."
+            },
+            {
+              "text": "Keeping the above mods installed no longer prevents Rouge from running normally; their conflict level has been reduced to “Minor Conflict”."
+            }
+          ]
+        },
+        {
+          "code": "jp",
+          "title": "26.12.5 アップデート",
+          "content": [
+            {
+              "subtitle": "新機能"
+            },
+            {
+              "text": "「互換性チェック」機能を追加しました。ボタンはタイトル画面にあり、クリックすると現在有効なMODのうち、何個が脳葉ローグライクと競合する可能性があるかを確認できます。"
+            },
+            {
+              "text": "この機能は誤検出の可能性があります。特に「MOD導入後に自動で装備を配布する」EGO MODでは注意してください。"
+            },
+            {
+              "text": "MOD競合を見つけた場合は、「互換性チェック」に表示されたMODを報告してください。アンケートにMOD本体を添付していただけると助かります。"
+            },
+            {
+              "text": "引き続き競合の解決に努めます！"
+            },
+            {
+              "subtitle": "体験最適化"
+            },
+            {
+              "text": "職員が追加ダメージを受けた時、そのダメージ種別を白ダメージに固定しました。追加ダメージでパニック職員が死亡する問題を防ぎます。"
+            },
+            {
+              "text": "「与えたダメージが大きいほどダメージ数字が大きくなる」効果に上限を設け、最大でバニラのダメージ数字の20倍までとしました。"
+            },
+            {
+              "text": "1日目では、ランダム脱走イベントはW級アブノーマリティのみを抽選します。条件を満たすアブノーマリティがいない場合、その日は脱走イベントを生成しません。1日目の青い星の脱走が攻略不能になる問題を防ぎます。"
+            },
+            {
+              "text": "炉では、結末専用ミーム（Hokma専用ミーム「沈黙の代償」など）がミーム一覧に表示されなくなりました。"
+            },
+            {
+              "text": "炉でミームにカーソルを合わせた時の説明に、ミームのレベルと流派の説明を追加しました。"
+            },
+            {
+              "text": "「異想天開」では、アブノーマリティ「白夜」の交換項目が出現しないようにしました。"
+            },
+            {
+              "text": "「能力構築」によるカクつきを最適化しました。"
+            },
+            {
+              "text": "Hokma戦で、職員が全滅し裏切り者だけが残った場合、そのプレイは失敗として扱われるようにしました。ゲームが終了できなくなる問題を防ぎます。"
+            },
+            {
+              "text": "内蔵告知の左側タイトルバーをスクロールできるようにしました。"
+            },
+            {
+              "text": "エラーページと体験を最適化しました。エラーでゲームが強制停止した際、ポップアップにアンケートリンクとログ打包機能が直接表示されます。"
+            },
+            {
+              "subtitle": "バランス調整"
+            },
+            {
+              "text": "レベル1任務報酬のLOBポイントを30点、レベル2を50点に変更しました。"
+            },
+            {
+              "text": "「時を惜しむ」任務の制限回数を90回から99回に変更しました。"
+            },
+            {
+              "text": "強耐性流派のレベル1ミーム3個を、重ね掛け可能から重ね掛け不可に変更しました。"
+            },
+            {
+              "text": "「此方、敵に面す」の効果は、アブノーマリティに加えて、試練とセフィラBOSSにも有効になりました。"
+            },
+            {
+              "text": "「能力構築」は、場にアブノーマリティ/試練/セフィラBOSSが存在する場合のみ、継続的に職員を生成します。"
+            },
+            {
+              "text": "炉で呪いを燃やす際、呪いミーム1個と装備1個を投入する必要があります。"
+            },
+            {
+              "text": "Hokma専用ミーム「沈黙の代償」に新効果を追加：職員が白夜と使徒から受ける恐怖ダメージは一律で「軽い」として扱われます。このミームを獲得した時、「一罪と百善」を収容している場合はそれを除去します。（まだサボるつもりだった？）"
+            },
+            {
+              "subtitle": "BUG修正"
+            },
+            {
+              "text": "新しいプレイを開始した時、前回の状態確率が今回に持ち越されるBUGを修正しました。前回だけの紫の真夜中、開始時の警報、マップに前回の血痕が残るなどは、すべてこのBUGに含まれます。"
+            },
+            {
+              "text": "開始時のランダム装備に、丸太装備（名前や画像が欠落したテスト用装備）が出現することがある問題を修正しました。"
+            },
+            {
+              "text": "開始時のランダム装備に、不正な薄瞑装備が出現し、職員が不正装備を着けたまま翌日に入るとクラッシュする問題を修正しました。この問題はバニラ薄瞑とリメイク薄瞑の両方で発生していました。"
+            },
+            {
+              "text": "開始画面で部長切替ボタンを素早くクリックすると、多重残像が発生するBUGを修正しました。"
+            },
+            {
+              "text": "Hod部長効果「自殺死亡時に精神ダメージを与えない」が機能していないBUGを修正しました。"
+            },
+            {
+              "text": "Yesod部長効果がテキストと一致しないBUGを修正しました。"
+            },
+            {
+              "text": "職員を特定のエレベーターへ移動させる際にゲームがエラーになるBUGを修正しました。"
+            },
+            {
+              "text": "大退/小退後に装備が確率で失われるBUGの修正を試みました。この修正は成功していない可能性があります。"
+            },
+            {
+              "text": "同じ任務報酬を素早くクリックするとエラーになるBUGを修正しました。"
+            },
+            {
+              "text": "「相変態靭性」を解除した後、HP上限ロック効果が消えないBUGを修正しました。"
+            },
+            {
+              "text": "「協同治世」の軽減効果が誤って職員に適用されるBUGを修正しました。"
+            },
+            {
+              "text": "炉で呪いミームを「燃焼」した際、呪いが自己増殖してゲームがクラッシュするBUGを修正しました。"
+            },
+            {
+              "text": "Binah線の36日目開始時に、ゲームが停止またはエラーになるBUGを修正しました。"
+            },
+            {
+              "subtitle": "互換性最適化"
+            },
+            {
+              "text": "「探索支部」をクリックした際、エラーでゲームを開始できないことがありました。実際には一部のアブノーマリティMODがローグライクと競合していたためで、現在は最適化されています。"
+            },
+            {
+              "text": "この種のアブノーマリティMODが導入されている場合、新しいローグライクを開始すると、以前のように直接クラッシュせず、どのMODが競合しているかを通知します。"
+            },
+            {
+              "text": "任務完了後に装備報酬を受け取る際、エラーが発生することがありました。実際には一部のEGO MODがローグライクと競合していたためで、現在は最適化されています。"
+            },
+            {
+              "text": "問題のあるMODが導入されている場合、新しいローグライクを開始すると、以前のように直接クラッシュせず、どのMODに問題があるかを通知します。"
+            },
+            {
+              "text": "上記のMODを残していてもローグライクは正常に動作するようになり、競合レベルは「軽微な競合」に下がりました。"
+            }
+          ]
+        },
+        {
+          "code": "kr",
+          "title": "26.12.5 업데이트",
+          "content": [
+            {
+              "subtitle": "신규 기능"
+            },
+            {
+              "text": "“호환성 검사” 기능을 추가했습니다. 버튼은 타이틀 화면에 있으며, 클릭하면 현재 활성화된 모드 중 몇 개가 뇌엽 로그라이크와 충돌할 수 있는지 확인할 수 있습니다."
+            },
+            {
+              "text": "이 기능은 오탐이 발생할 수 있습니다. 특히 “모드 설치 후 자동으로 장비를 지급하는” EGO 모드에서 주의하세요."
+            },
+            {
+              "text": "모드 충돌을 발견하면 “호환성 검사”에 표시된 모드를 제보해 주세요. 설문에 모드 본체를 첨부해 주시면 더 좋습니다."
+            },
+            {
+              "text": "계속해서 충돌 문제를 해결하도록 노력하겠습니다!"
+            },
+            {
+              "subtitle": "편의성 개선"
+            },
+            {
+              "text": "직원이 추가 피해를 받을 때 추가 피해의 피해 유형을 흰색 피해로 고정하여, 추가 피해로 광란 직원이 사망하는 문제를 방지했습니다."
+            },
+            {
+              "text": "“피해가 클수록 피해 숫자가 커지는” 효과에 상한을 추가하여 최대 원본 피해 숫자 크기의 20배로 제한했습니다."
+            },
+            {
+              "text": "1일차에는 무작위 탈출 이벤트가 W급 이상체만 추첨합니다. 조건에 맞는 이상체가 없으면 해당 일에는 탈출 이벤트를 생성하지 않아, 1일차 블루 스타 탈출이 클리어 불가능해지는 문제를 방지합니다."
+            },
+            {
+              "text": "용광로에서 결말 전용 밈(예: Hokma 전용 밈 “침묵의 대가”)이 밈 목록에 더 이상 표시되지 않습니다."
+            },
+            {
+              "text": "용광로에서 밈에 마우스를 올렸을 때 표시되는 설명에 밈 등급과 계열 설명을 추가했습니다."
+            },
+            {
+              "text": "“액시엄”에서 이상체 “백야”의 교환 항목이 나타나지 않도록 했습니다."
+            },
+            {
+              "text": "“역량 구축”으로 인한 렉을 최적화했습니다."
+            },
+            {
+              "text": "Hokma 전투에서 직원이 전멸하고 배신자만 남으면 해당 플레이는 실패로 처리되어, 게임이 끝나지 않는 문제를 방지합니다."
+            },
+            {
+              "text": "내장 공지 왼쪽 제목 표시줄을 스크롤할 수 있게 했습니다."
+            },
+            {
+              "text": "오류 페이지와 경험을 개선했습니다. 오류로 게임이 강제 중단될 때 팝업에서 설문 링크와 로그 묶기 기능을 바로 제공합니다."
+            },
+            {
+              "subtitle": "밸런스 조정"
+            },
+            {
+              "text": "1급 임무 보상의 LOB 포인트를 30점, 2급은 50점으로 변경했습니다."
+            },
+            {
+              "text": "“시간 아끼기” 임무의 제한 횟수를 90회에서 99회로 변경했습니다."
+            },
+            {
+              "text": "강저항 계열의 1급 밈 3개를 중첩 가능에서 중첩 불가로 변경했습니다."
+            },
+            {
+              "text": "“이쪽이 적이다” 효과가 이상체뿐 아니라 시련과 세피라 BOSS에도 적용됩니다."
+            },
+            {
+              "text": "“역량 구축”은 필드에 이상체/시련/세피라 BOSS가 존재할 때만 사무직을 지속적으로 생성합니다."
+            },
+            {
+              "text": "용광로에서 저주를 태울 때 저주 밈 1개와 장비 1개를 반드시 투입해야 합니다."
+            },
+            {
+              "text": "Hokma 전용 밈 “침묵의 대가”에 새 효과 추가: 직원이 백야와 사도로부터 받는 공포 피해는 항상 “쉬움”으로 처리됩니다. 이 밈을 획득할 때 “일죄와 백선” 이상체를 수용하고 있다면 제거합니다. (아직도 수업을 빼먹을 생각인가요?)"
+            },
+            {
+              "subtitle": "버그 수정"
+            },
+            {
+              "text": "새 게임을 시작할 때 이전 게임의 상태 확률이 이번 게임으로 이어지는 버그를 수정했습니다. 이전 게임에만 있던 보라색 자정, 시작 시 경보, 맵에 남아 있던 이전 게임의 혈흔 등이 모두 이 버그에 해당합니다."
+            },
+            {
+              "text": "시작 무작위 장비에 통나무 장비(이름이나 이미지가 누락된 테스트용 장비)가 확률적으로 나타나는 문제를 수정했습니다."
+            },
+            {
+              "text": "시작 무작위 장비에 불법 박명 장비가 확률적으로 나타나, 직원이 불법 장비를 착용한 채 다음 날로 넘어가면 충돌하는 문제를 수정했습니다. 이 문제는 원본 박명과 리메이크 박명 모두에서 발생했습니다."
+            },
+            {
+              "text": "시작 화면에서 장관 전환 버튼을 빠르게 클릭하면 다중 잔상이 생기는 버그를 수정했습니다."
+            },
+            {
+              "text": "Hod 장관 효과 “자살 사망 시 정신 피해를 주지 않음”이 작동하지 않던 버그를 수정했습니다."
+            },
+            {
+              "text": "Yesod 장관 효과가 텍스트와 일치하지 않던 버그를 수정했습니다."
+            },
+            {
+              "text": "직원을 특정 엘리베이터로 이동시키도록 지정할 때 게임이 오류를 내는 버그를 수정했습니다."
+            },
+            {
+              "text": "대퇴/소퇴 후 장비가 확률적으로 사라지는 버그를 수정하려 했습니다. 이 수정은 성공하지 않았을 수 있습니다."
+            },
+            {
+              "text": "같은 임무 보상을 빠르게 클릭하면 오류가 발생하는 버그를 수정했습니다."
+            },
+            {
+              "text": "“상변태 인성 강화”가 제거된 후 체력 상한 고정 효과가 사라지지 않는 버그를 수정했습니다."
+            },
+            {
+              "text": "“협력적 통치”의 피해 감소 효과가 잘못 직원에게 적용되는 버그를 수정했습니다."
+            },
+            {
+              "text": "용광로에서 저주 밈을 “소각”할 때 저주가 확률적으로 자가 증식하여 게임이 충돌하는 버그를 수정했습니다."
+            },
+            {
+              "text": "Binah 루트 36일차 시작 시 게임이 멈추거나 오류가 발생하는 버그를 수정했습니다."
+            },
+            {
+              "subtitle": "호환성 개선"
+            },
+            {
+              "text": "“탐색 지부”를 클릭할 때 오류로 게임을 시작할 수 없는 경우가 있었습니다. 실제로는 일부 이상체 모드가 로그라이크와 충돌한 것이며, 현재 개선되었습니다."
+            },
+            {
+              "text": "이런 이상체 모드가 설치되어 있으면 새 로그라이크를 시작할 때 이전처럼 바로 충돌하지 않고 어떤 모드가 충돌하는지 알려줍니다."
+            },
+            {
+              "text": "임무 완료 후 장비 보상을 받을 때 오류가 발생하는 경우가 있었습니다. 실제로는 일부 EGO 모드가 로그라이크와 충돌한 것이며, 현재 개선되었습니다."
+            },
+            {
+              "text": "문제가 있는 모드가 설치되어 있으면 새 로그라이크를 시작할 때 이전처럼 바로 충돌하지 않고 어떤 모드에 문제가 있는지 알려줍니다."
+            },
+            {
+              "text": "위 모드를 남겨 두어도 로그라이크가 정상적으로 실행되며, 충돌 등급이 “경미한 충돌”로 낮아졌습니다."
+            }
+          ]
+        },
+        {
+          "code": "ru",
+          "title": "Обновление 26.12.5",
+          "content": [
+            {
+              "subtitle": "Новые функции"
+            },
+            {
+              "text": "Добавлена функция «Проверка совместимости». Кнопка находится на главном экране; нажмите её, чтобы узнать, сколько включённых модов может конфликтовать с Lobotomy Rougelike."
+            },
+            {
+              "text": "Проверка может давать ложные срабатывания, особенно для EGO-модов, которые автоматически выдают снаряжение после установки."
+            },
+            {
+              "text": "Если вы обнаружили конфликт модов, сообщите о модах, указанных в «Проверке совместимости». Будет ещё лучше, если вы приложите сами моды к анкете."
+            },
+            {
+              "text": "Я продолжу пытаться решать эти конфликты!"
+            },
+            {
+              "subtitle": "Улучшения игрового опыта"
+            },
+            {
+              "text": "Когда сотрудники получают дополнительный урон, его тип теперь фиксируется как белый, что предотвращает смерть обезумевших сотрудников от дополнительного урона."
+            },
+            {
+              "text": "У эффекта «чем больше урон, тем крупнее число урона» появился предел — не более 20× от размера числа урона в оригинальной игре."
+            },
+            {
+              "text": "В первый день случайные события побега выбирают только аномалии уровня WAW. Если подходящих аномалий нет, событие побега в этот день не создаётся, что предотвращает непроходимый побег Blue Star в первый день."
+            },
+            {
+              "text": "В Горниле мемы, доступные только для концовок (например, мем Hokma «Цена тишины»), больше не появляются в списке мемов."
+            },
+            {
+              "text": "В Горниле во всплывающих описаниях мемов теперь также указываются уровень и школа мема."
+            },
+            {
+              "text": "В «Аксиоме» обмен на аномалию WhiteNight теперь запрещён."
+            },
+            {
+              "text": "Оптимизированы лаги, вызванные «Развитием способностей»."
+            },
+            {
+              "text": "В бою с Hokma, если все сотрудники мертвы и остался только Предатель, забег теперь считается проигранным — это предотвращает ситуацию, когда игра не может завершиться."
+            },
+            {
+              "text": "Строку заголовков слева во встроенных объявлениях теперь можно прокручивать."
+            },
+            {
+              "text": "Улучшены страница ошибки и её восприятие. Когда игра вынужденно останавливается из-за ошибки, во всплывающем окне теперь сразу доступны ссылка на анкету и упаковка логов."
+            },
+            {
+              "subtitle": "Изменения баланса"
+            },
+            {
+              "text": "Награда за задание 1-го уровня теперь даёт 30 очков LOB, за задание 2-го уровня — 50."
+            },
+            {
+              "text": "Лимит задания «Береги время» изменён с 90 на 99 раз."
+            },
+            {
+              "text": "Три мема 1-го уровня школы сопротивлений теперь нельзя складывать."
+            },
+            {
+              "text": "Эффект «Лицом к врагу» теперь действует не только на аномалии, но и на испытания и боссов Сефиры."
+            },
+            {
+              "text": "«Развитие способностей» теперь непрерывно создаёт клерков только при наличии аномалии, испытания или босса Сефиры."
+            },
+            {
+              "text": "В Горниле для сожжения проклятия теперь нужно вложить один мем-проклятие и один предмет снаряжения."
+            },
+            {
+              "text": "Эксклюзивный мем Hokma «Цена тишины» получил новый эффект: урон страха, получаемый сотрудниками от Белой ночи и её апостолов, всегда считается «лёгким». При получении этого мема, если «Один грех и сотня добрых дел» содержится, он удаляется. (Вы всё ещё хотели прогулять занятие?)"
+            },
+            {
+              "subtitle": "Исправления ошибок"
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой при начале нового забега вероятности состояний из предыдущего забега переносились в новый. Фиолетовая полночь из прошлого забега, тревога в начале, оставшиеся на карте пятна крови и подобное — всё это относилось к данной ошибке."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой в стартовом случайном снаряжении мог появиться «катящийся столб» (тестовое снаряжение без названия или спрайта)."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой в стартовом случайном снаряжении могло появиться недопустимое снаряжение Twilight; если сотрудник носил его при переходе на следующий день, игра падала. Проблема возникала как с оригинальным Twilight, так и с Twilight Remake."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой быстрое нажатие кнопок смены министров на стартовом экране создавало множественные остаточные изображения."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой эффект министра Hod «самоубийство больше не наносит урон рассудку» не работал."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой эффект министра Yesod не соответствовал тексту."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой назначение сотрудников на перемещение к определённым лифтам вызывало ошибку."
+            },
+            {
+              "text": "Предпринята попытка исправить ошибку, из-за которой снаряжение могло теряться после выхода в главное меню или перезапуска. Исправление может оказаться неудачным."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой быстрое нажатие одной и той же награды за задание вызывало ошибку."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой эффект блокировки предела здоровья не исчезал после удаления «Упрочнения при фазовом переходе»."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой снижение урона от «Совместного управления» ошибочно применялось к сотрудникам."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой при сожжении мема-проклятия в Горниле проклятие могло саморазмножаться и вызывать падение игры."
+            },
+            {
+              "text": "Исправлена ошибка, из-за которой в начале 36-го дня ветки Binah игра зависала или выдавала ошибку."
+            },
+            {
+              "subtitle": "Улучшения совместимости"
+            },
+            {
+              "text": "При нажатии «Исследовать филиал» иногда возникала ошибка, не позволявшая начать игру; на самом деле это было вызвано конфликтом некоторых модов аномалий с Rouge. Сейчас это улучшено."
+            },
+            {
+              "text": "Если такие моды аномалий установлены, при начале нового забега Rouge игра теперь предупредит, какие моды конфликтуют, вместо прямого падения, как раньше."
+            },
+            {
+              "text": "При получении награды снаряжением за выполнение задания иногда возникала ошибка; на самом деле это было вызвано конфликтом некоторых EGO-модов с Rouge. Сейчас это улучшено."
+            },
+            {
+              "text": "Если установлены проблемные моды, при начале нового забега Rouge игра теперь предупредит, в каких модах есть проблемы, вместо прямого падения, как раньше."
+            },
+            {
+              "text": "Если оставить указанные моды установленными, Rouge всё равно будет работать нормально; их уровень конфликта снижен до «Незначительного конфликта»."
             }
           ]
         }
