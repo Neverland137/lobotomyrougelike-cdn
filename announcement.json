@@ -1242,6 +1242,583 @@
           ]
         }
       ]
+    },
+    {
+      "id": "notice-008",
+      "type": "update",
+      "version": "1.1.0",
+      "locales": [
+        {
+          "code": "cn",
+          "title": "26.12.12更新",
+          "content": [
+            {
+              "subtitle": "新增功能"
+            },
+            {
+              "text": "游戏主页面左上角新增模组版本号。"
+            },
+            {
+              "text": "新增负难度，玩家在负难度下将获得增益，享受更简单、更轻松的游戏体验。"
+            },
+            {
+              "text": "新增彩蛋指令 huashu dugou，输入这个指令获得模因“云中行走”和“轮盘赌”，而且它们不能被重锻或者融合。"
+            },
+            {
+              "text": "新增彩蛋指令 huashu meibi，输入这个指令获得模因“All In”。"
+            },
+            {
+              "text": "这两个彩蛋是为内测人员“花束”量身打造，非常感谢！"
+            },
+            {
+              "text": "另有控制台指令 feiju allcurse，输入这个指令获得全部诅咒模因。"
+            },
+            {
+              "text": "feiju allcurse easy，输入这个指令获得全部诅咒模因，及其价值一半的奇思。"
+            },
+            {
+              "text": "这两个彩蛋则是为内测人员“肥橘”打造！"
+            },
+            {
+              "text": "新增控制台指令 ykmt check seed，输入后安吉拉播报本局种子，并将种子复制到剪贴板。"
+            },
+            {
+              "text": "感谢交流群群友提问如何查看种子，使我意识到现有的查看功能过于不便，从而制作了该指令。"
+            },
+            {
+              "subtitle": "体验优化"
+            },
+            {
+              "text": "在更新页提示玩家：“如果在线更新始终失败，请前往Nexus或交流群150247945下载更新，但使用这种方式的话您需要完全删除旧模组。”"
+            },
+            {
+              "text": "白夜与疫医不再出现在每天的异想体三选一中，避免提前选择白夜导致的种种问题与报错。"
+            },
+            {
+              "subtitle": "平衡性调整"
+            },
+            {
+              "text": "整体难度全部大幅度上调……我发现有的玩家打了15难度后，在问卷里填“非常简单”！"
+            },
+            {
+              "text": "特别地，现在难度不再是线性增长的。10难度-15难度之间，每个难度的差异和上一级相比都变得更大，请谨慎挑战15难度。"
+            },
+            {
+              "text": "Netzach部长正面效果改为：【+】安保升级：再生反应堆效果改为恢复员工8%的血量与精神值。"
+            },
+            {
+              "text": "削弱了情绪“平和”与“悠游”。"
+            },
+            {
+              "text": "“平和”获得的独立PEBOX由200%降低至150%；"
+            },
+            {
+              "text": "“悠游”现在会生成考验了，但考验的血量为正常的50%。"
+            },
+            {
+              "text": "完全重置了模因“岂曰无衣”的效果，并将其等级由3级降低至2级。"
+            },
+            {
+              "text": "其原效果为：每过10秒，同一区域内的员工将平分血量与精神值；修改后为：员工受到致死或致疯伤害时，公司内最健康的员工将代替其承担本次伤害。"
+            },
+            {
+              "text": "削弱了大量模因，尤其是强抗流派的模因。"
+            },
+            {
+              "text": "增强了限伤流派的模因。"
+            },
+            {
+              "text": "“云中行走”增强，结束游戏的概率由每帧0.003%下调至0.001%。"
+            },
+            {
+              "text": "特别感谢交流群群友“中野六佬”提出的平衡性调整建议！"
+            },
+            {
+              "subtitle": "BUG修复"
+            },
+            {
+              "text": "再次修复了开局随机装备中，概率出现滚木装备（名称或贴图丢失的测试用装备）的问题。我保证这次修好了……"
+            },
+            {
+              "text": "再次修复了开局随机装备中，概率出现不合法薄瞑装备，员工穿戴不合法装备进入下一天导致崩溃的问题，该问题曾出现在原版薄瞑和重置薄瞑上。这个我保证也修好了！"
+            },
+            {
+              "text": "修复了收容白夜后退出游戏，再次进入游戏时白夜更换房间，与存档不一致导致报错的问题。"
+            },
+            {
+              "text": "修复了Hokma线第35天开始时，员工不足12导致游戏卡顿且白夜无法出逃的问题，现在该情况会直接判负。"
+            },
+            {
+              "text": "修复了点击ESC菜单中“返回标题页”后，无法正常开始新一局的问题。"
+            },
+            {
+              "subtitle": "兼容性优化"
+            },
+            {
+              "text": "部分模组会提前解锁异想体的详细信息或修改独立PEBOX，导致肉鸽报错无法开局，现已修复该问题。"
+            },
+            {
+              "text": "部分装备模组贴图缺失，导致肉鸽报错，现已修复该问题。"
+            }
+          ]
+        },
+        {
+          "code": "en",
+          "title": "December 12, 2026 Update",
+          "content": [
+            {
+              "subtitle": "New Features"
+            },
+            {
+              "text": "Added the mod version number to the upper-left corner of the title screen."
+            },
+            {
+              "text": "Added negative difficulty. On negative difficulty, players receive buffs for a simpler, more relaxed experience."
+            },
+            {
+              "text": "Added the Easter egg command huashu dugou. Entering it grants the Memes “Walking in the Clouds” and “Russian Roulette”, and they cannot be Reforged or fused."
+            },
+            {
+              "text": "Added the Easter egg command huashu meibi. Entering it grants the Meme “All In”."
+            },
+            {
+              "text": "These two Easter eggs were made specially for internal tester Camellia (Huashu). Thank you very much!"
+            },
+            {
+              "text": "Added the console command feiju allcurse. Entering it grants all Cursed Memes."
+            },
+            {
+              "text": "feiju allcurse easy grants all Cursed Memes plus Wonder equal to half their value."
+            },
+            {
+              "text": "These two Easter eggs were made for internal tester Fallenstar (Feiju)!"
+            },
+            {
+              "text": "Added the console command ykmt check seed. Angela announces the current run’s seed and copies it to the clipboard."
+            },
+            {
+              "text": "Thanks to the community group member who asked how to view the seed. It made me realize the existing view was too inconvenient, so I added this command."
+            },
+            {
+              "subtitle": "Experience Improvements"
+            },
+            {
+              "text": "The update page now tells players: “If online updates keep failing, please download the update from Nexus or the community group 150247945. Note that this method requires completely deleting the old mod.”"
+            },
+            {
+              "text": "WhiteNight and Plague Doctor no longer appear in the daily three-choice Abnormality selection, preventing the various problems and errors caused by choosing WhiteNight early."
+            },
+            {
+              "subtitle": "Balance Changes"
+            },
+            {
+              "text": "Overall difficulty has been greatly increased across the board... I found some players filled in “very easy” on the survey after clearing difficulty 15!"
+            },
+            {
+              "text": "In particular, difficulty no longer scales linearly. Between difficulties 10 and 15, the gap between each level and the previous one becomes larger. Challenge difficulty 15 with caution."
+            },
+            {
+              "text": "Sephirah Netzach’s positive effect is now: [+] Security Upgrade: regeneration reactors now restore 8% of staff HP and SP."
+            },
+            {
+              "text": "Nerfed the moods “Peace” and “Leisure”."
+            },
+            {
+              "text": "“Peace”: Independent PE-box gained reduced from 200% to 150%."
+            },
+            {
+              "text": "“Leisure” now spawns Ordeals, but their HP is 50% of normal."
+            },
+            {
+              "text": "Completely reworked the Meme “Say Not That You Have No Robes” and lowered its grade from 3 to 2."
+            },
+            {
+              "text": "Its old effect was: every 10 seconds, employees in the same area evenly split HP and SP. Its new effect is: when an employee takes lethal or insanity-inducing damage, the healthiest employee in the company takes the damage instead."
+            },
+            {
+              "text": "Nerfed many Memes, especially those of the Resistance school."
+            },
+            {
+              "text": "Buffed Memes of the Damage Limit school."
+            },
+            {
+              "text": "Buffed “Walking in the Clouds”: the game-ending chance per frame is reduced from 0.003% to 0.001%."
+            },
+            {
+              "text": "Special thanks to community group member “中野六佬” for the balance suggestions!"
+            },
+            {
+              "subtitle": "Bug Fixes"
+            },
+            {
+              "text": "Fixed again the issue where starting random equipment could include “rolling log” equipment (test equipment with missing names or sprites). I promise it’s fixed this time..."
+            },
+            {
+              "text": "Fixed again the issue where starting random equipment could include illegal Twilight equipment; wearing illegal equipment into the next day caused a crash. This issue occurred with both vanilla Twilight and Twilight Reset. I promise this one is fixed too!"
+            },
+            {
+              "text": "Fixed an issue where, after containing WhiteNight and quitting the game, re-entering could place WhiteNight in a different room than the save, causing an error."
+            },
+            {
+              "text": "Fixed an issue on the Hokma route at the start of Day 35 where fewer than 12 employees caused the game to stutter and WhiteNight could not escape. This situation is now an immediate loss."
+            },
+            {
+              "text": "Fixed an issue where, after clicking “Return to Title” in the ESC menu, a new run could not start normally."
+            },
+            {
+              "subtitle": "Compatibility Improvements"
+            },
+            {
+              "text": "Some mods unlock Abnormality details early or modify Independent PE-box, causing Rouge to error and fail to start. This has been fixed."
+            },
+            {
+              "text": "Some equipment mods have missing sprites, causing Rouge to error. This has been fixed."
+            }
+          ]
+        },
+        {
+          "code": "jp",
+          "title": "26.12.12 アップデート",
+          "content": [
+            {
+              "subtitle": "新機能"
+            },
+            {
+              "text": "ゲームのホーム画面左上にMODのバージョン番号を追加しました。"
+            },
+            {
+              "text": "マイナス難易度を追加しました。マイナス難易度ではプレイヤーが強化を受け、より簡単で気楽なゲーム体験を楽しめます。"
+            },
+            {
+              "text": "隠しコマンド huashu dugou を追加しました。このコマンドを入力するとミーム「雲の上の散歩」と「ロシアンルーレット」を獲得でき、これらは再鋳造も合成もできません。"
+            },
+            {
+              "text": "隠しコマンド huashu meibi を追加しました。このコマンドを入力するとミーム「All In」を獲得できます。"
+            },
+            {
+              "text": "この2つの隠し要素は内部テスターのCamellia（花束）のために特別に作りました。本当にありがとう！"
+            },
+            {
+              "text": "また、コンソールコマンド feiju allcurse を追加しました。このコマンドを入力するとすべての呪いミームを獲得できます。"
+            },
+            {
+              "text": "feiju allcurse easy を入力すると、すべての呪いミームと、その価値の半分のワンダーを獲得できます。"
+            },
+            {
+              "text": "この2つの隠し要素は内部テスターのFallenstar（肥橘）のために作りました！"
+            },
+            {
+              "text": "コンソールコマンド ykmt check seed を追加しました。入力するとアンジェラが今回のシードを読み上げ、シードをクリップボードにコピーします。"
+            },
+            {
+              "text": "交流グループのメンバーがシードの確認方法を質問してくれたおかげで、既存の確認機能が不便すぎることに気づき、このコマンドを作りました。"
+            },
+            {
+              "subtitle": "体験最適化"
+            },
+            {
+              "text": "更新ページに「オンライン更新が何度も失敗する場合は、Nexusまたは交流グループ150247945から更新をダウンロードしてください。この方法を使う場合、古いMODを完全に削除する必要があります。」と表示するようにしました。"
+            },
+            {
+              "text": "白夜と疫医が毎日のアブノーマリティ三択に出現しなくなりました。白夜を早めに選ぶことで起こる様々な問題やエラーを防ぎます。"
+            },
+            {
+              "subtitle": "バランス調整"
+            },
+            {
+              "text": "全体の難易度を大幅に引き上げました……難易度15をクリアしたプレイヤーがアンケートに「とても簡単」と書いていたのを見つけたんです！"
+            },
+            {
+              "text": "特に、難易度はもう線形に上昇しません。難易度10から15の間では、各難易度と前の難易度との差がより大きくなります。難易度15への挑戦は慎重に。"
+            },
+            {
+              "text": "セフィラNetzachのポジティブ効果を変更：【+】警備強化：再生リアクターの効果が職員のHPと精神値を8%回復するようになる。"
+            },
+            {
+              "text": "感情「平穏」と「悠遊」を弱体化しました。"
+            },
+            {
+              "text": "「平穏」で獲得する独立PEboxを200%から150%に低下。"
+            },
+            {
+              "text": "「悠遊」は試練を生成するようになりましたが、試練のHPは通常の50%です。"
+            },
+            {
+              "text": "ミーム「豈曰無衣」の効果を完全に作り直し、レベルを3から2に下げました。"
+            },
+            {
+              "text": "元の効果：10秒ごとに同じエリアの職員がHPと精神値を均等に分け合う。変更後：職員が致死または発狂させるダメージを受けた時、社内で最も健康な職員が代わりにそのダメージを引き受ける。"
+            },
+            {
+              "text": "多くのミームを弱体化しました。特に高耐性流派のミームです。"
+            },
+            {
+              "text": "ダメージ制限流派のミームを強化しました。"
+            },
+            {
+              "text": "「雲の上の散歩」を強化：ゲームが終了する確率を1フレームあたり0.003%から0.001%に引き下げました。"
+            },
+            {
+              "text": "バランス調整の提案をくれた交流グループのメンバー「中野六佬」に特別な感謝を！"
+            },
+            {
+              "subtitle": "BUG修正"
+            },
+            {
+              "text": "開始時のランダム装備に、名前や画像が欠けたテスト用の「丸太」装備が出現することがある問題を再度修正しました。今回は本当に直したと約束します……"
+            },
+            {
+              "text": "開始時のランダム装備に、不正な薄瞑装備が出現し、職員が不正な装備を着けて次の日に入るとクラッシュする問題を再度修正しました。この問題は通常版の薄瞑とリセット版の薄瞑の両方で発生していました。これも本当に直したと約束します！"
+            },
+            {
+              "text": "白夜を収容した後にゲームを終了し、再びゲームに入ると白夜の部屋が変わり、セーブデータと一致せずエラーになる問題を修正しました。"
+            },
+            {
+              "text": "Hokmaルートの35日目開始時、職員が12人未満だとゲームがカクつき、白夜が脱走できない問題を修正しました。この状況は今後、即座に敗北となります。"
+            },
+            {
+              "text": "ESCメニューの「タイトルへ戻る」をクリックした後、新しいプレイを正常に開始できない問題を修正しました。"
+            },
+            {
+              "subtitle": "互換性最適化"
+            },
+            {
+              "text": "一部のMODがアブノーマリティの詳細情報を早期に解放したり、独立PEBOXを変更したりすることで、ローグがエラーで開始できない問題を修正しました。"
+            },
+            {
+              "text": "一部の装備MODで画像が欠けており、ローグがエラーになる問題を修正しました。"
+            }
+          ]
+        },
+        {
+          "code": "kr",
+          "title": "26.12.12 업데이트",
+          "content": [
+            {
+              "subtitle": "신규 기능"
+            },
+            {
+              "text": "게임 홈 화면 왼쪽 위에 모드 버전 번호를 추가했습니다."
+            },
+            {
+              "text": "마이너스 난이도를 추가했습니다. 마이너스 난이도에서는 플레이어가 강화 효과를 받아 더 쉽고 편안한 게임 경험을 즐길 수 있습니다."
+            },
+            {
+              "text": "이스터 에그 명령어 huashu dugou를 추가했습니다. 이 명령어를 입력하면 밈 “구름 위의 산책”과 “러시안 룰렛”을 획득하며, 이 둘은 재주조하거나 합성할 수 없습니다."
+            },
+            {
+              "text": "이스터 에그 명령어 huashu meibi를 추가했습니다. 이 명령어를 입력하면 밈 “All In”을 획득합니다."
+            },
+            {
+              "text": "이 두 이스터 에그는 내부 테스터 Camellia(花束)를 위해 특별히 만들었습니다. 정말 감사합니다!"
+            },
+            {
+              "text": "또한 콘솔 명령어 feiju allcurse를 추가했습니다. 이 명령어를 입력하면 모든 저주 밈을 획득합니다."
+            },
+            {
+              "text": "feiju allcurse easy를 입력하면 모든 저주 밈과 그 가치의 절반에 해당하는 원더를 획득합니다."
+            },
+            {
+              "text": "이 두 이스터 에그는 내부 테스터 Fallenstar(肥橘)를 위해 만들었습니다!"
+            },
+            {
+              "text": "콘솔 명령어 ykmt check seed를 추가했습니다. 입력하면 안젤라가 이번 판의 시드를 알려주고 시드를 클립보드에 복사합니다."
+            },
+            {
+              "text": "커뮤니티 그룹 멤버가 시드 확인 방법을 질문해 주신 덕분에 기존 확인 기능이 너무 불편하다는 것을 깨달아 이 명령어를 만들었습니다."
+            },
+            {
+              "subtitle": "편의성 개선"
+            },
+            {
+              "text": "업데이트 페이지에 “온라인 업데이트가 계속 실패하면 Nexus 또는 커뮤니티 그룹 150247945에서 업데이트를 다운로드하세요. 이 방법을 사용하면 기존 모드를 완전히 삭제해야 합니다.”라는 안내를 표시합니다."
+            },
+            {
+              "text": "백야와 역병 의사가 매일의 환상체 3택1에 더 이상 등장하지 않습니다. 백야를 일찍 선택해 발생하는 여러 문제와 오류를 방지합니다."
+            },
+            {
+              "subtitle": "밸런스 조정"
+            },
+            {
+              "text": "전체 난이도를 대폭 상향했습니다…… 난이도 15를 클리어한 어떤 플레이어가 설문지에 “매우 쉬움”이라고 적은 것을 발견했거든요!"
+            },
+            {
+              "text": "특히 이제 난이도는 선형으로 증가하지 않습니다. 난이도 10부터 15까지는 각 난이도와 이전 난이도의 차이가 더 커집니다. 난이도 15에 도전할 때는 신중하세요."
+            },
+            {
+              "text": "Netzach 세피라의 긍정 효과 변경: 【+】보안 강화: 재생 반응로 효과가 직원의 HP와 정신력을 8% 회복하도록 변경됩니다."
+            },
+            {
+              "text": "감정 “평온”과 “유유자적”을 너프했습니다."
+            },
+            {
+              "text": "“평온”에서 획득하는 독립 PEbox를 200%에서 150%로 낮췄습니다."
+            },
+            {
+              "text": "“유유자적”은 이제 시련을 생성하지만, 시련의 HP는 정상의 50%입니다."
+            },
+            {
+              "text": "밈 “어찌 옷이 없으랴”의 효과를 완전히 재작업하고 등급을 3급에서 2급으로 낮췄습니다."
+            },
+            {
+              "text": "기존 효과: 10초마다 같은 구역의 직원이 HP와 정신력을 균등하게 나눕니다. 변경 후: 직원이 치명적 피해 또는 정신이 붕괴될 피해를 받을 때, 회사에서 가장 건강한 직원이 대신 그 피해를 받습니다."
+            },
+            {
+              "text": "많은 밈을 너프했습니다. 특히 강저항 계열 밈입니다."
+            },
+            {
+              "text": "피해 제한 계열 밈을 강화했습니다."
+            },
+            {
+              "text": "“구름 위의 산책” 강화: 게임이 종료될 확률을 프레임당 0.003%에서 0.001%로 낮췄습니다."
+            },
+            {
+              "text": "밸런스 조정 제안을 해 주신 커뮤니티 그룹 멤버 “中野六佬”에게 특별히 감사드립니다!"
+            },
+            {
+              "subtitle": "버그 수정"
+            },
+            {
+              "text": "시작 무작위 장비에 이름이나 이미지가 없는 테스트용 “통나무” 장비가 확률적으로 등장하는 문제를 다시 수정했습니다. 이번에는 정말 고쳤다고 약속합니다……"
+            },
+            {
+              "text": "시작 무작위 장비에 불법적인 박명 장비가 확률적으로 등장하고, 직원이 불법 장비를 착용한 채 다음 날로 넘어가면 충돌하는 문제를 다시 수정했습니다. 이 문제는 원본 박명과 리셋 박명 모두에서 발생했습니다. 이것도 정말 고쳤다고 약속합니다!"
+            },
+            {
+              "text": "백야를 격리한 뒤 게임을 종료하고 다시 들어오면 백야가 다른 방으로 바뀌어 세이브와 일치하지 않아 오류가 발생하는 문제를 수정했습니다."
+            },
+            {
+              "text": "Hokma 루트 35일째 시작 시 직원이 12명 미만이면 게임이 끊기고 백야가 탈출하지 못하는 문제를 수정했습니다. 이제 이 상황은 즉시 패배로 처리됩니다."
+            },
+            {
+              "text": "ESC 메뉴에서 “타이틀로 돌아가기”를 클릭한 뒤 새 판을 정상적으로 시작할 수 없는 문제를 수정했습니다."
+            },
+            {
+              "subtitle": "호환성 개선"
+            },
+            {
+              "text": "일부 모드가 환상체의 상세 정보를 미리 해금하거나 독립 PEBOX를 변경해 로그라이크가 오류로 시작되지 못하는 문제를 수정했습니다."
+            },
+            {
+              "text": "일부 장비 모드의 이미지가 누락되어 로그라이크가 오류를 내는 문제를 수정했습니다."
+            }
+          ]
+        },
+        {
+          "code": "ru",
+          "title": "Обновление 26.12.12",
+          "content": [
+            {
+              "subtitle": "Новые функции"
+            },
+            {
+              "text": "Добавлен номер версии мода в левый верхний угол главного экрана."
+            },
+            {
+              "text": "Добавлена отрицательная сложность. На отрицательной сложности игрок получает усиления и более простой, спокойный игровой опыт."
+            },
+            {
+              "text": "Добавлена пасхальная команда huashu dugou. Ввод этой команды даёт мемы «Прогулка по облакам» и «Русская рулетка», которые нельзя переплавить или слить."
+            },
+            {
+              "text": "Добавлена пасхальная команда huashu meibi. Ввод этой команды даёт мем «All In»."
+            },
+            {
+              "text": "Эти две пасхалки созданы специально для внутреннего тестера Camellia (Хуашу). Большое спасибо!"
+            },
+            {
+              "text": "Также добавлена консольная команда feiju allcurse. Ввод этой команды даёт все проклятые мемы."
+            },
+            {
+              "text": "feiju allcurse easy даёт все проклятые мемы и Чудеса в размере половины их стоимости."
+            },
+            {
+              "text": "Эти две пасхалки созданы для внутреннего тестера Fallenstar (Фэйцзю)!"
+            },
+            {
+              "text": "Добавлена консольная команда ykmt check seed. После ввода Анджела объявляет сид текущего забега и копирует его в буфер обмена."
+            },
+            {
+              "text": "Спасибо участнику группы сообщества, который спросил, как посмотреть сид. Благодаря этому я понял, что существующий способ слишком неудобен, и сделал эту команду."
+            },
+            {
+              "subtitle": "Улучшения игрового опыта"
+            },
+            {
+              "text": "На странице обновления теперь отображается подсказка: «Если онлайн-обновление постоянно не удаётся, скачайте обновление с Nexus или в сообществе 150247945. При этом способе нужно полностью удалить старую версию мода.»"
+            },
+            {
+              "text": "WhiteNight и Чумной доктор больше не появляются в ежедневном выборе из трёх абнормальностей. Это предотвращает проблемы и ошибки, вызванные ранним выбором WhiteNight."
+            },
+            {
+              "subtitle": "Изменения баланса"
+            },
+            {
+              "text": "Общая сложность значительно повышена…… Я обнаружил, что некоторые игроки после прохождения сложности 15 писали в анкете «очень легко»!"
+            },
+            {
+              "text": "В частности, сложность больше не растёт линейно. Между сложностями 10 и 15 разница между каждым уровнем и предыдущим становится больше. Будьте осторожны при выборе сложности 15."
+            },
+            {
+              "text": "Позитивный эффект Сефиры Netzach изменён: [+] Усиление охраны: регенерационные реакторы теперь восстанавливают 8% HP и SP сотрудников."
+            },
+            {
+              "text": "Ослаблены настроения «Покой» и «Безмятежность»."
+            },
+            {
+              "text": "«Покой»: получаемый независимый PEBOX снижен с 200% до 150%."
+            },
+            {
+              "text": "«Безмятежность» теперь создаёт испытания, но их HP составляет 50% от обычного."
+            },
+            {
+              "text": "Эффект мема «Не говори, что нет одежды» полностью переработан, а его уровень снижен с 3-го до 2-го."
+            },
+            {
+              "text": "Прежний эффект: каждые 10 секунд сотрудники в одной зоне поровну делят HP и SP. Новый эффект: когда сотрудник получает смертельный урон или урон, который свёл бы его с ума, самый здоровый сотрудник компании принимает этот урон вместо него."
+            },
+            {
+              "text": "Ослаблено множество мемов, особенно мемы школы сопротивлений."
+            },
+            {
+              "text": "Усилены мемы школы ограничения урона."
+            },
+            {
+              "text": "«Прогулка по облакам» усилена: шанс завершения игры за кадр снижен с 0.003% до 0.001%."
+            },
+            {
+              "text": "Особая благодарность участнику группы сообщества «中野六佬» за предложения по балансу!"
+            },
+            {
+              "subtitle": "Исправления ошибок"
+            },
+            {
+              "text": "Повторно исправлена проблема, когда в стартовом случайном снаряжении мог появляться тестовое снаряжение «бревно» (без названия или спрайта). Обещаю, на этот раз исправлено……"
+            },
+            {
+              "text": "Повторно исправлена проблема, когда в стартовом случайном снаряжении мог появляться незаконный Twilight; если сотрудник надевал незаконное снаряжение и переходил на следующий день, игра падала. Проблема возникала как с ванильным Twilight, так и с Twilight Reset. Обещаю, это тоже исправлено!"
+            },
+            {
+              "text": "Исправлена проблема, когда после содержания WhiteNight и выхода из игры при повторном входе WhiteNight оказывался в другой комнате, что не совпадало с сохранением и вызывало ошибку."
+            },
+            {
+              "text": "Исправлена проблема на маршруте Hokma в начале 35-го дня: если сотрудников меньше 12, игра зависала, а WhiteNight не мог сбежать. Теперь такая ситуация сразу приводит к поражению."
+            },
+            {
+              "text": "Исправлена проблема, когда после нажатия «Вернуться в главное меню» в меню ESC новый забег не мог нормально начаться."
+            },
+            {
+              "subtitle": "Улучшения совместимости"
+            },
+            {
+              "text": "Некоторые моды заранее открывают подробную информацию об абнормальностях или изменяют независимый PEBOX, из-за чего Rouge падал и не мог начаться. Это исправлено."
+            },
+            {
+              "text": "У некоторых модов снаряжения отсутствуют спрайты, из-за чего Rouge падал. Это исправлено."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
