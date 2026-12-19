@@ -1819,6 +1819,268 @@
           ]
         }
       ]
+    },
+    {
+      "id": "notice-009",
+      "type": "update",
+      "version": "1.1.1",
+      "locales": [
+        {
+          "code": "cn",
+          "title": "26.12.19更新",
+          "content": [
+            {
+              "subtitle": "新增功能"
+            },
+            {
+              "text": "很多有趣的新东西……但是都被我藏起来了！"
+            },
+            {
+              "text": "敬请关注2027年1月16日即将进行的第一次大版本更新。"
+            },
+            {
+              "subtitle": "体验优化"
+            },
+            {
+              "text": "无"
+            },
+            {
+              "subtitle": "平衡性调整"
+            },
+            {
+              "text": "无"
+            },
+            {
+              "subtitle": "BUG修复"
+            },
+            {
+              "text": "尝试修复了“降灵术”与限伤流派模因未生效的问题。"
+            },
+            {
+              "text": "修复了模组版本更新后，旧的肉鸽存档失效的问题。"
+            },
+            {
+              "text": "修复了在员工部署页退出肉鸽模式，再次进入时丢失部分装备的问题。本问题存在已久且始终没有找到原因，这次由于一位主管在问卷中指明了原因，得以修复，非常感谢！"
+            },
+            {
+              "text": "修复了员工穿戴薄瞑重制版装备后，结束BOSS战时不能正常结算的问题。"
+            },
+            {
+              "text": "修复了Hokma线第35天开始时，员工不足12时，开始游戏未直接判负的问题。"
+            },
+            {
+              "subtitle": "兼容性优化"
+            },
+            {
+              "text": "部分模组不包含代码或代码错误，导致肉鸽报错无法开局，现已修复该问题。"
+            }
+          ]
+        },
+        {
+          "code": "en",
+          "title": "December 19, 2026 Update",
+          "content": [
+            {
+              "subtitle": "New Features"
+            },
+            {
+              "text": "Many interesting new things... but I've hidden them all away!"
+            },
+            {
+              "text": "Stay tuned for the first major version update on January 16, 2027."
+            },
+            {
+              "subtitle": "Experience Improvements"
+            },
+            {
+              "text": "None"
+            },
+            {
+              "subtitle": "Balance Changes"
+            },
+            {
+              "text": "None"
+            },
+            {
+              "subtitle": "Bug Fixes"
+            },
+            {
+              "text": "Attempted to fix an issue where the “Necromancy” Meme and the Damage Limit school Memes did not take effect."
+            },
+            {
+              "text": "Fixed an issue where old Rouge saves became invalid after a mod version update."
+            },
+            {
+              "text": "Fixed an issue where leaving Rouge mode from the employee deployment page and re-entering caused some equipment to be lost. This long-standing issue had never been traced to its cause; this time a manager identified the cause in the survey, and it was fixed. Thank you very much!"
+            },
+            {
+              "text": "Fixed an issue where ending a BOSS battle could fail to conclude normally when employees were wearing Twilight Remake equipment."
+            },
+            {
+              "text": "Fixed an issue on the Hokma route at the start of Day 35 where starting the game with fewer than 12 employees did not immediately result in a loss."
+            },
+            {
+              "subtitle": "Compatibility Improvements"
+            },
+            {
+              "text": "Some mods do not include code or contain code errors, causing Rouge to error and fail to start. This issue has been fixed."
+            }
+          ]
+        },
+        {
+          "code": "jp",
+          "title": "26.12.19 アップデート",
+          "content": [
+            {
+              "subtitle": "新機能"
+            },
+            {
+              "text": "たくさんの面白い新要素……でも全部隠してしまいました！"
+            },
+            {
+              "text": "2027年1月16日に予定されている初の大型バージョンアップデートにご期待ください。"
+            },
+            {
+              "subtitle": "体験最適化"
+            },
+            {
+              "text": "なし"
+            },
+            {
+              "subtitle": "バランス調整"
+            },
+            {
+              "text": "なし"
+            },
+            {
+              "subtitle": "BUG修正"
+            },
+            {
+              "text": "ミーム「降霊術」とダメージ制限流派のミームが効果を発揮しない問題の修正を試みました。"
+            },
+            {
+              "text": "MODバージョンの更新後、古いローグライクのセーブデータが無効になる問題を修正しました。"
+            },
+            {
+              "text": "職員配置画面からローグライクモードを退出し、再度入ると装備の一部が失われる問題を修正しました。この問題は長く存在していましたが原因が判明せず、今回ある管理者がアンケートで原因を指摘してくれたことで修正できました。本当にありがとうございます！"
+            },
+            {
+              "text": "職員が薄瞑リメイク版の装備を着用していると、BOSS戦終了時に正常に精算できない問題を修正しました。"
+            },
+            {
+              "text": "Hokmaルートの35日目開始時、職員が12人未満の状態でゲームを開始すると即座に敗北にならない問題を修正しました。"
+            },
+            {
+              "subtitle": "互換性最適化"
+            },
+            {
+              "text": "一部のMODにコードが含まれていない、またはコードにエラーがあるため、ローグライクがエラーを起こして開始できない問題を修正しました。"
+            }
+          ]
+        },
+        {
+          "code": "kr",
+          "title": "26.12.19 업데이트",
+          "content": [
+            {
+              "subtitle": "신규 기능"
+            },
+            {
+              "text": "재미있는 새로운 것들이 많지만…… 모두 숨겨 두었습니다!"
+            },
+            {
+              "text": "2027년 1월 16일에 예정된 첫 번째 대규모 버전 업데이트를 기대해 주세요."
+            },
+            {
+              "subtitle": "편의성 개선"
+            },
+            {
+              "text": "없음"
+            },
+            {
+              "subtitle": "밸런스 조정"
+            },
+            {
+              "text": "없음"
+            },
+            {
+              "subtitle": "버그 수정"
+            },
+            {
+              "text": "밈 “강령술”과 피해 제한 계열 밈이 효과를 발휘하지 않는 문제를 수정 시도했습니다."
+            },
+            {
+              "text": "모드 버전 업데이트 후 기존 로그라이크 세이브가 무효화되는 문제를 수정했습니다."
+            },
+            {
+              "text": "직원 배치 화면에서 로그라이크 모드를 나갔다가 다시 들어올 때 일부 장비가 사라지는 문제를 수정했습니다. 이 문제는 오래전부터 존재했지만 원인을 찾지 못했는데, 이번에 한 관리자가 설문지에서 원인을 짚어 주신 덕분에 수정할 수 있었습니다. 정말 감사합니다!"
+            },
+            {
+              "text": "직원이 박명 리메이크 장비를 착용한 상태에서 BOSS전을 종료할 때 정상적으로 정산되지 않는 문제를 수정했습니다."
+            },
+            {
+              "text": "Hokma 루트 35일째 시작 시 직원이 12명 미만인 상태로 게임을 시작했을 때 즉시 패배 처리되지 않는 문제를 수정했습니다."
+            },
+            {
+              "subtitle": "호환성 개선"
+            },
+            {
+              "text": "일부 모드에 코드가 없거나 코드 오류가 있어 로그라이크가 오류를 내고 시작할 수 없는 문제를 수정했습니다."
+            }
+          ]
+        },
+        {
+          "code": "ru",
+          "title": "Обновление 26.12.19",
+          "content": [
+            {
+              "subtitle": "Новые функции"
+            },
+            {
+              "text": "Много всего интересного и нового…… но я всё это спрятал!"
+            },
+            {
+              "text": "Следите за первым крупным обновлением версии, которое состоится 16 января 2027 года."
+            },
+            {
+              "subtitle": "Улучшения игрового опыта"
+            },
+            {
+              "text": "Нет"
+            },
+            {
+              "subtitle": "Изменения баланса"
+            },
+            {
+              "text": "Нет"
+            },
+            {
+              "subtitle": "Исправления ошибок"
+            },
+            {
+              "text": "Предпринята попытка исправить проблему, из-за которой мем «Вызов духов» и мемы школы ограничения урона не оказывали эффекта."
+            },
+            {
+              "text": "Исправлена проблема, из-за которой старые сохранения Rouge становились недействительными после обновления версии мода."
+            },
+            {
+              "text": "Исправлена проблема, из-за которой при выходе из режима Rouge на экране расстановки сотрудников и повторном входе терялась часть снаряжения. Эта проблема существовала давно, и её причину долго не удавалось найти; на этот раз один из менеджеров указал причину в анкете, благодаря чему её удалось исправить. Большое спасибо!"
+            },
+            {
+              "text": "Исправлена проблема, из-за которой завершение боя с BOSS не приводило к нормальному расчёту, если сотрудники были экипированы снаряжением Twilight Remake."
+            },
+            {
+              "text": "Исправлена проблема на маршруте Hokma в начале 35-го дня: при запуске игры с менее чем 12 сотрудниками поражение не засчитывалось сразу."
+            },
+            {
+              "subtitle": "Улучшения совместимости"
+            },
+            {
+              "text": "Некоторые моды не содержат кода или содержат ошибки в коде, из-за чего Rouge выдавал ошибку и не мог начаться. Эта проблема исправлена."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
